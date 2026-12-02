@@ -1,2 +1,3 @@
-# Redleaf724.github.io
-GitHub Pages site for Jim Redleaf (hosts Sniff at /sniff/)
+# redleaf724.github.io
+
+Hosts **Sniff** at https://redleaf724.github.io/sniff/
